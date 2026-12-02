@@ -1,0 +1,352 @@
+{
+  "errors": {
+    "network": "Could not connect to the server. Check your internet connection and try again.",
+    "forbidden": "You don't have access to this section"
+  },
+  "common": {
+    "retry": "Try again",
+    "clear": "Clear",
+    "allShown": "All shown · {{count}}",
+    "cancel": "Cancel"
+  },
+  "tabs": {
+    "home": "Home",
+    "promotions": "Promotions",
+    "promotionCheck": "Scanner",
+    "marketplaces": "Marketplace",
+    "settings": "Settings",
+    "fakeDiscounts": "Control"
+  },
+  "theme": {
+    "label": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "locale": {
+    "label": "Language"
+  },
+  "comingSoon": {
+    "title": "Coming soon",
+    "description": "This section is in progress"
+  },
+  "dashboard": {
+    "loadError": "Could not load the dashboard data",
+    "stats": {
+      "products": "Tracked products",
+      "productsHint": "Across all marketplaces",
+      "marketplaces": "Marketplaces",
+      "marketplacesHint": "Connected sites",
+      "brands": "Brands",
+      "brandsHint": "Detected brands",
+      "priceChanges": "Price changes",
+      "priceChangesHint": "Last 24 hours",
+      "priceUp": "Price went up",
+      "priceDown": "Price went down"
+    },
+    "panels": {
+      "priceTrend": "Price trend",
+      "priceTrendHint": "Average price over time",
+      "marketplaceShare": "Marketplace share",
+      "marketplaceShareHint": "By number of products",
+      "latestChanges": "Latest price changes",
+      "latestChangesHint": "Products with the biggest change",
+      "topBrands": "Top brands",
+      "topBrandsHint": "By number of products"
+    },
+    "empty": {
+      "title": "No data yet",
+      "description": "A chart will appear here once the backend is connected"
+    },
+    "ranking": {
+      "title": "Top promoters",
+      "share": "Share of products on sale",
+      "discountShort": "discount",
+      "empty": "No promotion data yet"
+    }
+  },
+  "promotionCheck": {
+    "description": "Check whether a discount is real from a price tag photo or a product link",
+    "scan": "Scan a QR code",
+    "scanned": "Scanned code",
+    "resultSoon": "The check result will appear here: this part is connected in the next step",
+    "verdicts": {
+      "compliant": "Compliant",
+      "violation": "Violation",
+      "insufficientData": "Not enough data",
+      "notRegulated": "Rule does not apply",
+      "noPromotion": "No discount found",
+      "productNotFound": "Product not found",
+      "ambiguousProduct": "Choose the product"
+    },
+    "rules": {
+      "categoryExemption": "Category",
+      "lowestPrice30d": "Lowest price in 30 days",
+      "historyCoverage": "Price history coverage",
+      "discountPercentMatches": "Discount percent",
+      "currentPriceMatches": "Current price on the site"
+    }
+  },
+  "marketplaces": {
+    "listDescription": "Tracked marketplaces. Pick one to see its prices and promotions",
+    "empty": "No marketplaces yet",
+    "loadError": "Could not load marketplaces",
+    "notFound": "Marketplace not found",
+    "notFoundHint": "This marketplace does not exist or was removed. Pick another one from the list",
+    "unnamed": "Unnamed marketplace",
+    "period": "Period",
+    "periodDays": "{{count}} days",
+    "loadDashboardError": "Could not load data",
+    "stats": {
+      "products": "Total products",
+      "productsAdded": "newly added",
+      "onSale": "On sale now",
+      "onSaleShare": "of the assortment",
+      "averageDiscount": "Average discount",
+      "averageDiscountChange": "vs previous period",
+      "averageDiscountNoChange": "No data for the previous period",
+      "priceChanges": "Price changes",
+      "priceUp": "up",
+      "priceDown": "down",
+      "outOfStock": "Out of stock",
+      "outOfStockShare": "not in stock",
+      "brands": "Brands",
+      "brandsAdded": "new brands",
+      "pp": "{{value}} pp"
+    }
+  },
+  "settings": {
+    "description": "App language and appearance"
+  },
+  "validation": {
+    "required": "Fill in this field",
+    "tooLong": "The text is too long",
+    "email": "Enter a valid email address",
+    "passwordLength": "The password must be 8–72 characters",
+    "code": "Enter the 6-digit code"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "logout": "Sign out",
+    "email": "Email",
+    "emailPlaceholder": "you@gmail.com",
+    "password": "Password",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "First Last",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "accountMenu": "Account: {{name}}"
+  },
+  "roles": {
+    "citizen": "Citizen",
+    "employee": "Employee",
+    "admin": "Super admin"
+  },
+  "login": {
+    "title": "Sign in to Hisba",
+    "description": "Use your email and password",
+    "submit": "Sign in",
+    "noAccount": "Don't have an account?",
+    "toRegister": "Sign up",
+    "errors": {
+      "invalidCredentials": "Wrong email or password"
+    }
+  },
+  "register": {
+    "title": "Create an account",
+    "description": "We'll send a confirmation code to your email",
+    "emailHint": "Only Gmail addresses are accepted for now",
+    "passwordHint": "{{min}}–{{max}} characters",
+    "submit": "Send code",
+    "hasAccount": "Already have an account?",
+    "toLogin": "Sign in",
+    "verifyTitle": "Confirm your email",
+    "verifyDescription": "Enter the 6-digit code from the email",
+    "codeSent": "A confirmation code was sent to",
+    "codeExpires": "The code is valid until {{time}}",
+    "code": "Confirmation code",
+    "verify": "Confirm",
+    "resend": "Resend code",
+    "resendIn": "Resend in {{time}}",
+    "changeEmail": "Change email",
+    "errors": {
+      "invalid": "Invalid data. Use a Gmail address and an 8–72 character password",
+      "emailTaken": "This email is already registered",
+      "tooSoon": "A code was sent recently. Try again in a moment",
+      "mailFailed": "Could not send the code by email. Try again later",
+      "invalidCode": "The code is wrong or expired. After too many attempts, request a new code",
+      "noPending": "No registration request found. Start again"
+    }
+  },
+  "promotions": {
+    "description": "Active promotions and discounts across marketplaces",
+    "count": "{{count}} promotions",
+    "searchPlaceholder": "Search by product name",
+    "filters": {
+      "allSites": "All marketplaces"
+    },
+    "sort": {
+      "discount": "Biggest discount",
+      "newest": "Newest first",
+      "priceAsc": "Cheapest first",
+      "priceDesc": "Most expensive first"
+    },
+    "discount": {
+      "all": "Any discount",
+      "from10": "From 10%",
+      "from30": "From 30%",
+      "from50": "From 50%"
+    },
+    "availability": {
+      "outOfStock": "Out of stock",
+      "preOrder": "Pre-order"
+    },
+    "since": "since {{date}}",
+    "unnamed": "Unnamed product",
+    "openOnSite": "{{name}} — open on the site",
+    "loadError": "Could not load promotions",
+    "empty": "No promotions yet",
+    "emptyHint": "Discounts on the marketplaces will show up here",
+    "noResults": "Nothing found",
+    "noResultsHint": "Try another search or filters",
+    "aiDetails": "AI details",
+    "aiDetailsFor": "AI explanation of {{name}}"
+  },
+  "scanner": {
+    "hint": "Point the frame at the QR code or barcode on the price tag",
+    "notFound": "No QR code found in the photo. Pick another one",
+    "close": "Close",
+    "gallery": "Pick from gallery",
+    "torchOn": "Turn on flashlight",
+    "torchOff": "Turn off flashlight",
+    "permissionTitle": "Camera access needed",
+    "permissionDescription": "Hisba uses the camera to scan QR codes",
+    "permissionAllow": "Allow",
+    "permissionSettings": "Open settings"
+  },
+  "profile": {
+    "title": "Profile",
+    "guest": "Guest",
+    "guestDescription": "Sign in or create an account. You can also use the app without one",
+    "settings": "Settings"
+  },
+  "date": {
+    "dayMonth": "{{month}} {{day}}",
+    "dayMonthYear": "{{month}} {{day}}, {{year}}",
+    "monthsShort": {
+      "january": "Jan",
+      "february": "Feb",
+      "march": "Mar",
+      "april": "Apr",
+      "may": "May",
+      "june": "Jun",
+      "july": "Jul",
+      "august": "Aug",
+      "september": "Sep",
+      "october": "Oct",
+      "november": "Nov",
+      "december": "Dec"
+    }
+  },
+  "aiChat": {
+    "title": "Hisba AI",
+    "subtitle": "Promotions assistant",
+    "close": "Close the chat",
+    "send": "Send",
+    "retry": "Try again",
+    "thinking": "The AI is writing",
+    "placeholder": "Ask about this promotion…",
+    "welcomeTitle": "Hi! I am Hisba AI.",
+    "noPromotion": "Open Promotions and tap \"AI details\" on a promotion",
+    "templateAnswer": "The AI is busy, this answer was built from a template",
+    "rulesTitle": "Check results",
+    "suggestions": {
+      "isReal": "Is this discount real?",
+      "priceBefore": "What was the price before?",
+      "worthBuying": "Is it worth buying now?"
+    },
+    "errors": {
+      "notFound": "The AI service could not find this promotion. It may have ended.",
+      "invalid": "The question could not be read. Try a shorter one.",
+      "upstream": "The price data service did not answer. Try again in a moment.",
+      "unavailable": "Could not reach the AI service. Try again in a moment."
+    }
+  },
+  "fakeDiscounts": {
+    "title": "Fake discounts",
+    "count": "{{count}} cases",
+    "unnamed": "Unnamed product",
+    "openOnSite": "Open on the site",
+    "realShort": "real: {{value}}",
+    "loadError": "Could not load the cases",
+    "empty": "No fake discounts found yet",
+    "emptyHint": "The system checks promotions every day; detected cases appear here",
+    "noResults": "Nothing found",
+    "noResultsHint": "Try changing the filters",
+    "detailTitle": "Fake discount case",
+    "detailLoadError": "Could not load the case",
+    "status": {
+      "new": "New",
+      "reviewed": "Reviewed",
+      "all": "All"
+    },
+    "filters": {
+      "status": "Status",
+      "allSites": "All marketplaces",
+      "allTypes": "All types"
+    },
+    "types": {
+      "priceRaised": "Price raised before",
+      "inflatedOldPrice": "Inflated old price"
+    },
+    "errors": {
+      "notFound": "Case not found",
+      "alreadyReviewed": "This case has already been reviewed"
+    },
+    "details": {
+      "promotionPrice": "Promo price",
+      "claimedDiscount": "Claimed discount",
+      "claimedHint": "Shown by the seller",
+      "realDiscount": "Real discount",
+      "realHint": "Against the 30-day lowest price",
+      "priceRange": "Price before the promotion",
+      "priceRangeHint": "Lowest and highest in 30 days",
+      "range": "{{min}} – {{max}}",
+      "findingsTitle": "What was found",
+      "timelineTitle": "Tracking",
+      "promotionStartedAt": "Promotion started",
+      "firstPromotionStartedAt": "First promotion started",
+      "detectedAt": "First detected",
+      "lastDetectedAt": "Last detected",
+      "detectionsCount": "Detected",
+      "times": "{{count}} times",
+      "observations": "30-day observations",
+      "observationsValue": "{{count}} prices"
+    },
+    "findings": {
+      "priceRaised": "Before the promotion, on {{date}}, the price was raised from {{from}} to {{to}} (+{{percent}}). Then {{price}} was shown as a “discount” — the level before the raise.",
+      "priceRaisedNoDate": "Before the promotion the price was raised from {{from}} to {{to}} (+{{percent}}). Then {{price}} was shown as a “discount” — the level before the raise.",
+      "inflatedOldPrice": "The shown old price {{oldPrice}} is {{percent}} above the highest price of the last 30 days ({{highest}}). The product was never sold at that price."
+    },
+    "review": {
+      "title": "Review",
+      "reviewedBy": "Reviewed by {{name}} · {{date}}",
+      "noNote": "No note left",
+      "noteLabel": "Note",
+      "notePlaceholder": "For example: a warning was sent to the seller",
+      "noteHelp": "Optional. Mark it after the seller has been notified.",
+      "submit": "Mark reviewed"
+    },
+    "warning": {
+      "send": "Send message",
+      "success": "Warning sent",
+      "successHint": "Sent at {{time}}",
+      "unavailable": "Could not send the warning. Try again a bit later.",
+      "confirmTitle": "Send the warning?",
+      "confirmText": "The seller will receive a warning about this case with all the evidence. A sent message cannot be recalled.",
+      "confirmSubmit": "Send",
+      "sent": "Sent"
+    },
+    "employeesOnly": "This section is for Hisba employees only"
+  }
+}

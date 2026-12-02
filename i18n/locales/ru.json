@@ -1,0 +1,352 @@
+{
+  "errors": {
+    "network": "Не удалось подключиться к серверу. Проверьте интернет и попробуйте снова.",
+    "forbidden": "У вас нет доступа к этому разделу"
+  },
+  "common": {
+    "retry": "Повторить",
+    "clear": "Очистить",
+    "allShown": "Показаны все · {{count}}",
+    "cancel": "Отмена"
+  },
+  "tabs": {
+    "home": "Главная",
+    "promotions": "Акции",
+    "promotionCheck": "Сканер",
+    "marketplaces": "Маркетплейс",
+    "settings": "Настройки",
+    "fakeDiscounts": "Контроль"
+  },
+  "theme": {
+    "label": "Тема",
+    "system": "Системная",
+    "light": "Светлая",
+    "dark": "Тёмная"
+  },
+  "locale": {
+    "label": "Язык"
+  },
+  "comingSoon": {
+    "title": "Скоро",
+    "description": "Этот раздел в разработке"
+  },
+  "dashboard": {
+    "loadError": "Не удалось загрузить данные дашборда",
+    "stats": {
+      "products": "Отслеживаемые товары",
+      "productsHint": "По всем маркетплейсам",
+      "marketplaces": "Маркетплейсы",
+      "marketplacesHint": "Подключённые сайты",
+      "brands": "Бренды",
+      "brandsHint": "Найденные бренды",
+      "priceChanges": "Изменения цен",
+      "priceChangesHint": "За последние 24 часа",
+      "priceUp": "Цена выросла",
+      "priceDown": "Цена снизилась"
+    },
+    "panels": {
+      "priceTrend": "Динамика цен",
+      "priceTrendHint": "Изменение средней цены во времени",
+      "marketplaceShare": "Доля маркетплейсов",
+      "marketplaceShareHint": "По количеству товаров",
+      "latestChanges": "Последние изменения цен",
+      "latestChangesHint": "Товары с наибольшим изменением",
+      "topBrands": "Топ брендов",
+      "topBrandsHint": "По количеству товаров"
+    },
+    "empty": {
+      "title": "Данных пока нет",
+      "description": "После подключения бэкенда здесь появится график"
+    },
+    "ranking": {
+      "title": "Лидеры по акциям",
+      "share": "Доля товаров на акции",
+      "discountShort": "скидка",
+      "empty": "Данных об акциях пока нет"
+    }
+  },
+  "promotionCheck": {
+    "description": "Проверьте честность скидки по фото ценника или ссылке на товар",
+    "scan": "Сканировать QR-код",
+    "scanned": "Отсканированный код",
+    "resultSoon": "Здесь появится результат проверки: эта часть будет подключена на следующем этапе",
+    "verdicts": {
+      "compliant": "Соответствует правилу",
+      "violation": "Не соответствует правилу",
+      "insufficientData": "Недостаточно данных",
+      "notRegulated": "Правило не применяется",
+      "noPromotion": "Скидка не найдена",
+      "productNotFound": "Товар не найден",
+      "ambiguousProduct": "Выберите товар"
+    },
+    "rules": {
+      "categoryExemption": "Категория",
+      "lowestPrice30d": "Минимальная цена за 30 дней",
+      "historyCoverage": "Полнота истории цен",
+      "discountPercentMatches": "Процент скидки",
+      "currentPriceMatches": "Текущая цена на сайте"
+    }
+  },
+  "marketplaces": {
+    "listDescription": "Отслеживаемые маркетплейсы. Выберите один, чтобы увидеть цены и акции",
+    "empty": "Маркетплейсов пока нет",
+    "loadError": "Не удалось загрузить маркетплейсы",
+    "notFound": "Маркетплейс не найден",
+    "notFoundHint": "Такого маркетплейса нет или он удалён. Выберите другой в списке",
+    "unnamed": "Маркетплейс без названия",
+    "period": "Период",
+    "periodDays": "{{count}} дн.",
+    "loadDashboardError": "Не удалось загрузить данные",
+    "stats": {
+      "products": "Всего товаров",
+      "productsAdded": "новых",
+      "onSale": "Сейчас в акции",
+      "onSaleShare": "от ассортимента",
+      "averageDiscount": "Средняя скидка",
+      "averageDiscountChange": "к прошлому периоду",
+      "averageDiscountNoChange": "Нет данных за прошлый период",
+      "priceChanges": "Изменения цен",
+      "priceUp": "выросли",
+      "priceDown": "снизились",
+      "outOfStock": "Нет в наличии",
+      "outOfStockShare": "нет на складе",
+      "brands": "Бренды",
+      "brandsAdded": "новых брендов",
+      "pp": "{{value}} п.п."
+    }
+  },
+  "settings": {
+    "description": "Язык и внешний вид приложения"
+  },
+  "validation": {
+    "required": "Заполните поле",
+    "tooLong": "Слишком длинный текст",
+    "email": "Введите корректный email",
+    "passwordLength": "Пароль должен содержать 8–72 символа",
+    "code": "Введите 6-значный код"
+  },
+  "auth": {
+    "signIn": "Войти",
+    "logout": "Выйти",
+    "email": "Email",
+    "emailPlaceholder": "you@gmail.com",
+    "password": "Пароль",
+    "fullName": "Полное имя",
+    "fullNamePlaceholder": "Имя Фамилия",
+    "showPassword": "Показать пароль",
+    "hidePassword": "Скрыть пароль",
+    "accountMenu": "Аккаунт: {{name}}"
+  },
+  "roles": {
+    "citizen": "Гражданин",
+    "employee": "Сотрудник",
+    "admin": "Супер-админ"
+  },
+  "login": {
+    "title": "Вход в Hisba",
+    "description": "Войдите с помощью email и пароля",
+    "submit": "Войти",
+    "noAccount": "Нет аккаунта?",
+    "toRegister": "Зарегистрируйтесь",
+    "errors": {
+      "invalidCredentials": "Неверный email или пароль"
+    }
+  },
+  "register": {
+    "title": "Регистрация",
+    "description": "Создайте аккаунт: мы отправим код подтверждения на ваш email",
+    "emailHint": "Пока принимаются только адреса Gmail",
+    "passwordHint": "{{min}}–{{max}} символов",
+    "submit": "Отправить код",
+    "hasAccount": "Уже есть аккаунт?",
+    "toLogin": "Войти",
+    "verifyTitle": "Подтвердите email",
+    "verifyDescription": "Введите 6-значный код из письма",
+    "codeSent": "Код подтверждения отправлен на",
+    "codeExpires": "Код действует до {{time}}",
+    "code": "Код подтверждения",
+    "verify": "Подтвердить",
+    "resend": "Отправить код ещё раз",
+    "resendIn": "Повторно через {{time}}",
+    "changeEmail": "Изменить email",
+    "errors": {
+      "invalid": "Неверные данные. Используйте адрес Gmail, пароль — 8–72 символа",
+      "emailTaken": "Этот email уже зарегистрирован",
+      "tooSoon": "Код был отправлен недавно. Попробуйте чуть позже",
+      "mailFailed": "Не удалось отправить код на email. Попробуйте позже",
+      "invalidCode": "Неверный или просроченный код. Если попыток много, запросите новый код",
+      "noPending": "Заявка на регистрацию не найдена. Начните заново"
+    }
+  },
+  "promotions": {
+    "description": "Активные акции и скидки на маркетплейсах",
+    "count": "{{count}} акций",
+    "searchPlaceholder": "Поиск по названию товара",
+    "filters": {
+      "allSites": "Все маркетплейсы"
+    },
+    "sort": {
+      "discount": "Самая большая скидка",
+      "newest": "Сначала новые",
+      "priceAsc": "Сначала дешевле",
+      "priceDesc": "Сначала дороже"
+    },
+    "discount": {
+      "all": "Любая скидка",
+      "from10": "От 10%",
+      "from30": "От 30%",
+      "from50": "От 50%"
+    },
+    "availability": {
+      "outOfStock": "Нет в наличии",
+      "preOrder": "Под заказ"
+    },
+    "since": "с {{date}}",
+    "unnamed": "Товар без названия",
+    "openOnSite": "{{name}} — открыть на сайте",
+    "loadError": "Не удалось загрузить акции",
+    "empty": "Акций пока нет",
+    "emptyHint": "Когда на маркетплейсах появятся скидки, они будут здесь",
+    "noResults": "Ничего не найдено",
+    "noResultsHint": "Измените поиск или фильтры",
+    "aiDetails": "Подробнее AI",
+    "aiDetailsFor": "Объяснение AI: {{name}}"
+  },
+  "scanner": {
+    "hint": "Наведите рамку на QR-код или штрихкод на ценнике",
+    "notFound": "На фото не найден QR-код. Выберите другое фото",
+    "close": "Закрыть",
+    "gallery": "Выбрать из галереи",
+    "torchOn": "Включить фонарик",
+    "torchOff": "Выключить фонарик",
+    "permissionTitle": "Нужен доступ к камере",
+    "permissionDescription": "Hisba использует камеру, чтобы сканировать QR-коды",
+    "permissionAllow": "Разрешить",
+    "permissionSettings": "Открыть настройки"
+  },
+  "profile": {
+    "title": "Профиль",
+    "guest": "Гость",
+    "guestDescription": "Войдите в аккаунт или зарегистрируйтесь. Приложением можно пользоваться и без аккаунта",
+    "settings": "Настройки"
+  },
+  "date": {
+    "dayMonth": "{{day}} {{month}}",
+    "dayMonthYear": "{{day}} {{month}} {{year}}",
+    "monthsShort": {
+      "january": "янв",
+      "february": "фев",
+      "march": "мар",
+      "april": "апр",
+      "may": "мая",
+      "june": "июн",
+      "july": "июл",
+      "august": "авг",
+      "september": "сен",
+      "october": "окт",
+      "november": "ноя",
+      "december": "дек"
+    }
+  },
+  "aiChat": {
+    "title": "Hisba AI",
+    "subtitle": "Помощник по акциям",
+    "close": "Закрыть чат",
+    "send": "Отправить",
+    "retry": "Повторить",
+    "thinking": "AI пишет ответ",
+    "placeholder": "Задайте вопрос об этой акции…",
+    "welcomeTitle": "Здравствуйте! Я Hisba AI.",
+    "noPromotion": "В разделе «Акции» нажмите «AI подробнее» у нужной акции",
+    "templateAnswer": "AI сейчас недоступен, ответ составлен по шаблону",
+    "rulesTitle": "Результаты проверки",
+    "suggestions": {
+      "isReal": "Эта скидка настоящая?",
+      "priceBefore": "Какой была цена до акции?",
+      "worthBuying": "Стоит ли покупать сейчас?"
+    },
+    "errors": {
+      "notFound": "Эта акция не найдена в AI-сервисе. Возможно, она уже закончилась.",
+      "invalid": "Не удалось прочитать вопрос. Попробуйте короче.",
+      "upstream": "Сервис цен не ответил. Попробуйте чуть позже.",
+      "unavailable": "Не удалось подключиться к AI-сервису. Попробуйте чуть позже."
+    }
+  },
+  "fakeDiscounts": {
+    "title": "Фиктивные скидки",
+    "count": "Случаев: {{count}}",
+    "unnamed": "Товар без названия",
+    "openOnSite": "Открыть на сайте",
+    "realShort": "реально: {{value}}",
+    "loadError": "Не удалось загрузить случаи",
+    "empty": "Фиктивных скидок пока не найдено",
+    "emptyHint": "Система ежедневно проверяет акции, найденные случаи появятся здесь",
+    "noResults": "Ничего не найдено",
+    "noResultsHint": "Измените фильтры",
+    "detailTitle": "Случай фиктивной скидки",
+    "detailLoadError": "Не удалось загрузить случай",
+    "status": {
+      "new": "Новые",
+      "reviewed": "Рассмотренные",
+      "all": "Все"
+    },
+    "filters": {
+      "status": "Статус",
+      "allSites": "Все маркетплейсы",
+      "allTypes": "Все типы"
+    },
+    "types": {
+      "priceRaised": "Цену подняли перед акцией",
+      "inflatedOldPrice": "Завышена старая цена"
+    },
+    "errors": {
+      "notFound": "Случай не найден",
+      "alreadyReviewed": "Этот случай уже рассмотрен"
+    },
+    "details": {
+      "promotionPrice": "Цена по акции",
+      "claimedDiscount": "Заявленная скидка",
+      "claimedHint": "Указал продавец",
+      "realDiscount": "Реальная скидка",
+      "realHint": "От минимальной цены за 30 дней",
+      "priceRange": "Цена до акции",
+      "priceRangeHint": "Минимум и максимум за 30 дней",
+      "range": "{{min}} – {{max}}",
+      "findingsTitle": "Что обнаружено",
+      "timelineTitle": "Наблюдение",
+      "promotionStartedAt": "Начало акции",
+      "firstPromotionStartedAt": "Начало первой акции",
+      "detectedAt": "Впервые обнаружено",
+      "lastDetectedAt": "Последнее обнаружение",
+      "detectionsCount": "Обнаружено",
+      "times": "{{count}} раз(а)",
+      "observations": "Наблюдения за 30 дней",
+      "observationsValue": "Цен: {{count}}"
+    },
+    "findings": {
+      "priceRaised": "Перед акцией, {{date}}, цену подняли с {{from}} до {{to}} (+{{percent}}). Затем {{price}} показали как «скидку» — это уровень цены до повышения.",
+      "priceRaisedNoDate": "Перед акцией цену подняли с {{from}} до {{to}} (+{{percent}}). Затем {{price}} показали как «скидку» — это уровень цены до повышения.",
+      "inflatedOldPrice": "Указанная старая цена {{oldPrice}} на {{percent}} выше максимальной цены за 30 дней ({{highest}}). По этой цене товар не продавался."
+    },
+    "review": {
+      "title": "Рассмотрение",
+      "reviewedBy": "Рассмотрел(а) {{name}} · {{date}}",
+      "noNote": "Без комментария",
+      "noteLabel": "Комментарий",
+      "notePlaceholder": "Например: продавцу отправлено предупреждение",
+      "noteHelp": "Необязательно. Отметьте после уведомления продавца.",
+      "submit": "Рассмотрено"
+    },
+    "warning": {
+      "send": "Отправить сообщение",
+      "success": "Предупреждение отправлено",
+      "successHint": "Время отправки: {{time}}",
+      "unavailable": "Не удалось отправить предупреждение. Повторите попытку позже.",
+      "confirmTitle": "Отправить предупреждение?",
+      "confirmText": "Продавцу будет отправлено предупреждение по этому случаю со всеми доказательствами. Отправленное сообщение нельзя отозвать.",
+      "confirmSubmit": "Отправить",
+      "sent": "Отправлено"
+    },
+    "employeesOnly": "Этот раздел только для сотрудников Hisba"
+  }
+}
