@@ -6,6 +6,7 @@ import { LoadError } from '~/components/common/LoadError'
 import { IconStore } from '~/components/icons'
 import { DEFAULT_MARKETPLACE_PERIOD, MARKETPLACE_PERIODS } from '~/constants/marketplaces'
 import { MarketplaceHeader } from '~/features/marketplaces/MarketplaceHeader'
+import { MarketplacePromotionChart } from '~/features/marketplaces/MarketplacePromotionChart'
 import { MarketplaceStats } from '~/features/marketplaces/MarketplaceStats'
 import { useApiError } from '~/hooks/useApiError'
 import { useSiteQuery } from '~/rest/query/site/site.query'
@@ -66,7 +67,17 @@ export default function MarketplaceScreen() {
       />
       {dashboard.isError && !dashboard.data
         ? <LoadError title={t('marketplaces.loadDashboardError')} message={apiErrorMessage(dashboard.error)} onRetry={() => dashboard.refetch()} />
-        : <MarketplaceStats dashboard={dashboard.data} loading={dashboard.isFetching} />}
+        : (
+            <>
+              <MarketplaceStats dashboard={dashboard.data} loading={dashboard.isFetching} />
+              <MarketplacePromotionChart
+                key={period}
+                promotions={dashboard.data?.promotions ?? []}
+                loading={dashboard.isFetching}
+                dimmed={dashboard.isFetching && Boolean(dashboard.data)}
+              />
+            </>
+          )}
     </BaseScreen>
   )
 }

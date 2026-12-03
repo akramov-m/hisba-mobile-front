@@ -1,5 +1,5 @@
-import { IconChartColumn, IconChartLine, IconPackage, IconStore, IconTag, IconTrendingUp } from '~/components/icons'
-import type { DashboardMedalRank, DashboardMedalStyle, DashboardPanel, DashboardStat } from '~/types/dashboard'
+import { IconPackage, IconStore, IconTag, IconTrendingUp } from '~/components/icons'
+import type { DashboardMedalRank, DashboardMedalStyle, DashboardStat } from '~/types/dashboard'
 
 export const DASHBOARD_STATS: DashboardStat[] = [
   { id: 'products', labelKey: 'dashboard.stats.products', hintKey: 'dashboard.stats.productsHint', icon: IconPackage },
@@ -8,13 +8,6 @@ export const DASHBOARD_STATS: DashboardStat[] = [
   { id: 'priceChanges', labelKey: 'dashboard.stats.priceChanges', hintKey: 'dashboard.stats.priceChangesHint', icon: IconTrendingUp },
 ]
 
-/** Chart panels; no endpoint yet, they show an empty state */
-export const DASHBOARD_PANELS: DashboardPanel[] = [
-  { titleKey: 'dashboard.panels.priceTrend', descriptionKey: 'dashboard.panels.priceTrendHint', icon: IconChartLine },
-  { titleKey: 'dashboard.panels.marketplaceShare', descriptionKey: 'dashboard.panels.marketplaceShareHint', icon: IconChartColumn },
-  { titleKey: 'dashboard.panels.latestChanges', descriptionKey: 'dashboard.panels.latestChangesHint', icon: IconTrendingUp },
-  { titleKey: 'dashboard.panels.topBrands', descriptionKey: 'dashboard.panels.topBrandsHint', icon: IconTag },
-]
 
 /** Rows while the ranking loads */
 export const DASHBOARD_RANKING_SKELETON_ROWS = 5

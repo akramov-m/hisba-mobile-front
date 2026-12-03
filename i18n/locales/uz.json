@@ -44,19 +44,8 @@
       "priceUp": "Narxi oshgan",
       "priceDown": "Narxi tushgan"
     },
-    "panels": {
-      "priceTrend": "Narx dinamikasi",
-      "priceTrendHint": "O'rtacha narxning vaqt bo'yicha o'zgarishi",
-      "marketplaceShare": "Marketplace'lar ulushi",
-      "marketplaceShareHint": "Mahsulotlar soni bo'yicha",
-      "latestChanges": "So'nggi narx o'zgarishlari",
-      "latestChangesHint": "Eng ko'p o'zgargan mahsulotlar",
-      "topBrands": "Top brendlar",
-      "topBrandsHint": "Mahsulotlar soni bo'yicha"
-    },
     "empty": {
-      "title": "Ma'lumot hali yo'q",
-      "description": "Backend ulangach bu yerda diagramma ko'rinadi"
+      "title": "Ma'lumot hali yo'q"
     },
     "ranking": {
       "title": "Top aksiyachilar",
@@ -66,10 +55,22 @@
     }
   },
   "promotionCheck": {
-    "description": "Narx yorlig'i rasmi yoki mahsulot havolasi bo'yicha chegirma haqiqiyligini tekshiring",
-    "scan": "QR kodni skanerlash",
-    "scanned": "Skanerlangan kod",
-    "resultSoon": "Tekshiruv natijasi shu yerda chiqadi: bu qism keyingi bosqichda ulanadi",
+    "scan": "Skanerni ochish",
+    "newCheck": "Yangi tekshiruv",
+    "empty": {
+      "title": "Hali tekshiruv yo'q",
+      "description": "QR kodni skanerlang yoki narx yorlig'ini rasmga oling: natija, narxlar va qoidalar shu yerda chiqadi"
+    },
+    "conclusion": {
+      "analyzing": "Tahlil qilinmoqda…",
+      "analyzingHint": "AI narxlarni o'qiyapti va narx tarixi bilan solishtiryapti",
+      "claimTitle": "Aniqlangan narxlar",
+      "analyzingCodeHint": "Mahsulot narx tarixi bilan solishtirilyapti"
+    },
+    "verdict": {
+      "checkedAt": "Tekshirildi: {{date}}",
+      "confidence": "AI ishonchi {{value}}"
+    },
     "verdicts": {
       "compliant": "Qoidaga mos",
       "violation": "Qoidaga mos emas",
@@ -79,12 +80,75 @@
       "productNotFound": "Mahsulot topilmadi",
       "ambiguousProduct": "Mahsulotni tanlang"
     },
+    "claim": {
+      "oldPrice": "Oldingi narx",
+      "newPrice": "Aksiya narxi",
+      "discountPercent": "Chegirma"
+    },
+    "sources": {
+      "photo": "Rasm (AI)",
+      "code": "Havola / QR",
+      "manual": "Qo'lda"
+    },
+    "errors": {
+      "title": "Tekshirib bo'lmadi",
+      "invalidRequest": "So'rov noto'g'ri. Kiritilgan ma'lumotlarni tekshiring",
+      "imageRejected": "Fayl o'qiladigan rasm emas yoki juda kichik",
+      "imageTooLarge": "Rasm hajmi juda katta",
+      "notAPromotion": "Rasmda narx yorlig'i, banner yoki mahsulot sahifasi topilmadi",
+      "unsupportedCode": "Havola kuzatilayotgan marketplace'dagi mahsulotga olib bormaydi",
+      "extractionFailed": "AI rasmni o'qiy olmadi. Birozdan keyin qayta urinib ko'ring",
+      "upstreamFailed": "Narx ma'lumotlari xizmati javob bermadi. Birozdan keyin qayta urinib ko'ring"
+    },
+    "review": {
+      "title": "Narxlarni tasdiqlang",
+      "description": "AI narxlarni aniq o'qiy olmadi. Yorliqdagi narxlar bilan solishtirib ko'ring"
+    },
+    "candidates": {
+      "title": "Mos mahsulotlar",
+      "description": "Mahsulot aniq topilmadi. Rasmdagisini tanlang",
+      "score": "Moslik {{value}}",
+      "select": "Tanlash"
+    },
+    "analysis": {
+      "promoPrice": "Aksiya narxi",
+      "promotionStart": "Aksiya boshlangan: {{date}}",
+      "promotionStartAssumed": "Saytda ko'rinmagan, tekshiruv sanasi: {{date}}",
+      "promotionStartUnknown": "Aksiya boshlanishi noma'lum",
+      "shownOldPrice": "Ko'rsatilgan oldingi narx",
+      "shownOldPriceHint": "Do'kon ko'rsatgan \"oldin\" narxi",
+      "referencePrice": "30 kunlik eng past narx",
+      "referenceWindow": "{{range}} oralig'ida",
+      "referenceMissing": "Aksiyadan oldin narx tarixi yo'q",
+      "advertisedDiscount": "E'lon qilingan chegirma",
+      "advertisedDiscountHint": "Ko'rsatilgan narxlar bo'yicha",
+      "realDiscount": "Haqiqiy chegirma",
+      "realDiscountHint": "30 kunlik eng past narxga nisbatan"
+    },
+    "product": {
+      "title": "Mahsulot",
+      "site": "Marketplace",
+      "brand": "Brend",
+      "model": "Model",
+      "category": "Kategoriya",
+      "open": "Saytda ochish"
+    },
     "rules": {
+      "title": "Qoidalar",
+      "critical": "Asosiy",
       "categoryExemption": "Kategoriya",
       "lowestPrice30d": "30 kunlik eng past narx",
       "historyCoverage": "Narx tarixi to'liqligi",
       "discountPercentMatches": "Chegirma foizi",
       "currentPriceMatches": "Saytdagi joriy narx"
+    },
+    "ruleStatus": {
+      "passed": "Mos",
+      "failed": "Buzilgan",
+      "warning": "Ogohlantirish",
+      "inconclusive": "Aniqlanmadi",
+      "skipped": "Tegishli emas",
+      "exempt": "Istisno"
     }
   },
   "marketplaces": {
@@ -113,6 +177,14 @@
       "brands": "Brendlar",
       "brandsAdded": "yangi brend",
       "pp": "{{value}} pp"
+    },
+    "chart": {
+      "title": "Aksiya dinamikasi",
+      "onSale": "Aksiyadagi mahsulotlar",
+      "discount": "O'rtacha chegirma",
+      "observed": "Kuzatilgan mahsulotlar",
+      "empty": "Bu davrda aksiyalar bo'lmagan",
+      "emptyHint": "Boshqa davrni tanlab ko'ring"
     }
   },
   "settings": {
@@ -213,16 +285,17 @@
     "aiDetailsFor": "{{name}} haqida AI tushuntirishi"
   },
   "scanner": {
-    "hint": "Narx yorlig'idagi QR kod yoki shtrix-kodni ramkaga to'g'rilang",
-    "notFound": "Rasmda QR kod topilmadi. Boshqa rasm tanlang",
+    "hint": "QR kodni ramkaga to'g'rilang yoki narx yorlig'ini rasmga oling",
     "close": "Yopish",
     "gallery": "Galereyadan tanlash",
     "torchOn": "Chiroqni yoqish",
     "torchOff": "Chiroqni o'chirish",
     "permissionTitle": "Kameraga ruxsat kerak",
-    "permissionDescription": "QR kodni skanerlash uchun Hisba kameradan foydalanadi",
+    "permissionDescription": "QR kodni skanerlash va narx yorlig'ini rasmga olish uchun Hisba kameradan foydalanadi",
     "permissionAllow": "Ruxsat berish",
-    "permissionSettings": "Sozlamalarni ochish"
+    "permissionSettings": "Sozlamalarni ochish",
+    "capture": "Rasmga olish",
+    "captureFailed": "Rasmga olib bo'lmadi. Qayta urinib ko'ring"
   },
   "profile": {
     "title": "Profil",

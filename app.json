@@ -5,16 +5,22 @@
     "scheme": "hisba",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/hisba-ikonka-yashil-1024.png",
+    "icon": "./assets/images/hisba-app-icon-1024.png",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "uz.hisba.mobile",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
     },
     "android": {
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/images/hisba-ikonka-qora-1024.png"
+      "favicon": "./assets/images/hisba-icon-1024.png"
     },
     "plugins": [
       "expo-router",
@@ -24,7 +30,7 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "Hisba narx yorlig'idagi QR kodni skanerlash uchun kameradan foydalanadi",
+          "cameraPermission": "Hisba QR kodni skanerlash va narx yorlig'ini rasmga olish uchun kameradan foydalanadi",
           "microphonePermission": false,
           "recordAudioAndroid": false
         }
@@ -32,7 +38,7 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Hisba QR kodli rasmni galereyadan tanlash uchun rasmlaringizga kiradi",
+          "photosPermission": "Hisba QR kodli yoki narx yorlig'i rasmini galereyadan tanlash uchun rasmlaringizga kiradi",
           "cameraPermission": false,
           "microphonePermission": false
         }

@@ -44,19 +44,8 @@
       "priceUp": "Цена выросла",
       "priceDown": "Цена снизилась"
     },
-    "panels": {
-      "priceTrend": "Динамика цен",
-      "priceTrendHint": "Изменение средней цены во времени",
-      "marketplaceShare": "Доля маркетплейсов",
-      "marketplaceShareHint": "По количеству товаров",
-      "latestChanges": "Последние изменения цен",
-      "latestChangesHint": "Товары с наибольшим изменением",
-      "topBrands": "Топ брендов",
-      "topBrandsHint": "По количеству товаров"
-    },
     "empty": {
-      "title": "Данных пока нет",
-      "description": "После подключения бэкенда здесь появится график"
+      "title": "Данных пока нет"
     },
     "ranking": {
       "title": "Лидеры по акциям",
@@ -66,10 +55,22 @@
     }
   },
   "promotionCheck": {
-    "description": "Проверьте честность скидки по фото ценника или ссылке на товар",
-    "scan": "Сканировать QR-код",
-    "scanned": "Отсканированный код",
-    "resultSoon": "Здесь появится результат проверки: эта часть будет подключена на следующем этапе",
+    "scan": "Открыть сканер",
+    "newCheck": "Новая проверка",
+    "empty": {
+      "title": "Проверок пока нет",
+      "description": "Отсканируйте QR-код или сфотографируйте ценник: результат, цены и правила появятся здесь"
+    },
+    "conclusion": {
+      "analyzing": "Идёт анализ…",
+      "analyzingHint": "AI считывает цены и сверяет их с историей цен",
+      "claimTitle": "Распознанные цены",
+      "analyzingCodeHint": "Сравниваем с историей цен товара"
+    },
+    "verdict": {
+      "checkedAt": "Проверено: {{date}}",
+      "confidence": "Уверенность AI {{value}}"
+    },
     "verdicts": {
       "compliant": "Соответствует правилу",
       "violation": "Не соответствует правилу",
@@ -79,12 +80,75 @@
       "productNotFound": "Товар не найден",
       "ambiguousProduct": "Выберите товар"
     },
+    "claim": {
+      "oldPrice": "Старая цена",
+      "newPrice": "Цена по акции",
+      "discountPercent": "Скидка"
+    },
+    "sources": {
+      "photo": "Фото (AI)",
+      "code": "Ссылка / QR",
+      "manual": "Вручную"
+    },
+    "errors": {
+      "title": "Не удалось проверить",
+      "invalidRequest": "Неверный запрос. Проверьте введённые данные",
+      "imageRejected": "Файл не является читаемым изображением или слишком мал",
+      "imageTooLarge": "Изображение слишком большое",
+      "notAPromotion": "На фото не найден ценник, баннер или страница товара",
+      "unsupportedCode": "Ссылка не ведёт на товар отслеживаемого маркетплейса",
+      "extractionFailed": "AI не смог распознать фото. Попробуйте позже",
+      "upstreamFailed": "Сервис данных о ценах не ответил. Попробуйте позже"
+    },
+    "review": {
+      "title": "Подтвердите цены",
+      "description": "ИИ не смог точно прочитать цены. Сверьте их с ценником"
+    },
+    "candidates": {
+      "title": "Похожие товары",
+      "description": "Товар не определён однозначно. Выберите тот, что на фото",
+      "score": "Совпадение {{value}}",
+      "select": "Выбрать"
+    },
+    "analysis": {
+      "promoPrice": "Цена по акции",
+      "promotionStart": "Акция началась: {{date}}",
+      "promotionStartAssumed": "На сайте не видна, дата проверки: {{date}}",
+      "promotionStartUnknown": "Начало акции неизвестно",
+      "shownOldPrice": "Указанная старая цена",
+      "shownOldPriceHint": "Цена «до», которую показывает магазин",
+      "referencePrice": "Минимальная цена за 30 дней",
+      "referenceWindow": "В период {{range}}",
+      "referenceMissing": "Нет истории цен до акции",
+      "advertisedDiscount": "Заявленная скидка",
+      "advertisedDiscountHint": "По указанным ценам",
+      "realDiscount": "Реальная скидка",
+      "realDiscountHint": "Относительно минимальной цены за 30 дней"
+    },
+    "product": {
+      "title": "Товар",
+      "site": "Маркетплейс",
+      "brand": "Бренд",
+      "model": "Модель",
+      "category": "Категория",
+      "open": "Открыть на сайте"
+    },
     "rules": {
+      "title": "Правила",
+      "critical": "Основное",
       "categoryExemption": "Категория",
       "lowestPrice30d": "Минимальная цена за 30 дней",
       "historyCoverage": "Полнота истории цен",
       "discountPercentMatches": "Процент скидки",
       "currentPriceMatches": "Текущая цена на сайте"
+    },
+    "ruleStatus": {
+      "passed": "Соблюдено",
+      "failed": "Нарушено",
+      "warning": "Предупреждение",
+      "inconclusive": "Не определено",
+      "skipped": "Не применяется",
+      "exempt": "Исключение"
     }
   },
   "marketplaces": {
@@ -113,6 +177,14 @@
       "brands": "Бренды",
       "brandsAdded": "новых брендов",
       "pp": "{{value}} п.п."
+    },
+    "chart": {
+      "title": "Динамика акций",
+      "onSale": "Товары в акции",
+      "discount": "Средняя скидка",
+      "observed": "Отслеживаемые товары",
+      "empty": "В этом периоде акций не было",
+      "emptyHint": "Попробуйте выбрать другой период"
     }
   },
   "settings": {
@@ -213,16 +285,17 @@
     "aiDetailsFor": "Объяснение AI: {{name}}"
   },
   "scanner": {
-    "hint": "Наведите рамку на QR-код или штрихкод на ценнике",
-    "notFound": "На фото не найден QR-код. Выберите другое фото",
+    "hint": "Наведите рамку на QR-код или сфотографируйте ценник",
     "close": "Закрыть",
     "gallery": "Выбрать из галереи",
     "torchOn": "Включить фонарик",
     "torchOff": "Выключить фонарик",
     "permissionTitle": "Нужен доступ к камере",
-    "permissionDescription": "Hisba использует камеру, чтобы сканировать QR-коды",
+    "permissionDescription": "Hisba использует камеру, чтобы сканировать QR-коды и фотографировать ценники",
     "permissionAllow": "Разрешить",
-    "permissionSettings": "Открыть настройки"
+    "permissionSettings": "Открыть настройки",
+    "capture": "Сфотографировать",
+    "captureFailed": "Не удалось сделать снимок. Попробуйте ещё раз"
   },
   "profile": {
     "title": "Профиль",

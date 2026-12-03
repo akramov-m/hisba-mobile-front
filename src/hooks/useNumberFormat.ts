@@ -1,6 +1,13 @@
 import { useMemo } from 'react'
 import { useLocale } from './useLocale'
 
+/** hisba-ai sends money and percents as decimal strings ("19000.00"); a number for display only */
+function toNumber(value: number | string | null | undefined): number | null {
+  if (value === null || value === undefined || value === '') return null
+  const number = typeof value === 'string' ? Number(value) : value
+  return Number.isFinite(number) ? number : null
+}
+
 /** Same helpers as web useNumberFormat. They return null for a missing value; the caller shows EMPTY_VALUE. */
 export function useNumberFormat() {
   const { intlLocale } = useLocale()
@@ -25,9 +32,15 @@ export function useNumberFormat() {
       },
       formatSignedDecimal: (value: number | null | undefined): string | null =>
         value === null || value === undefined ? null : signedDecimal.format(value),
-      /** 99000, 'UZS' → '99 000 UZS' (no fractions); falls back to a plain number for an unknown currency */
-      formatMoney: (value: number | null | undefined, currency: string): string | null => {
-        if (value === null || value === undefined) return null
+      /** "34.5" (hisba-ai decimal string) → "34,5 %" */
+      formatDecimalPercent: (value: string | null | undefined): string | null => {
+        const number = toNumber(value)
+        return number === null ? null : percent.format(number / 100)
+      },
+      /** 99000 or "99000.00", 'UZS' → '99 000 UZS' (no fractions); falls back to a plain number for an unknown currency */
+      formatMoney: (input: number | string | null | undefined, currency: string): string | null => {
+        const value = toNumber(input)
+        if (value === null) return null
         try {
           return new Intl.NumberFormat(intlLocale, { style: 'currency', currency, maximumFractionDigits: 0 }).format(value)
         }

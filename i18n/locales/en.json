@@ -44,19 +44,8 @@
       "priceUp": "Price went up",
       "priceDown": "Price went down"
     },
-    "panels": {
-      "priceTrend": "Price trend",
-      "priceTrendHint": "Average price over time",
-      "marketplaceShare": "Marketplace share",
-      "marketplaceShareHint": "By number of products",
-      "latestChanges": "Latest price changes",
-      "latestChangesHint": "Products with the biggest change",
-      "topBrands": "Top brands",
-      "topBrandsHint": "By number of products"
-    },
     "empty": {
-      "title": "No data yet",
-      "description": "A chart will appear here once the backend is connected"
+      "title": "No data yet"
     },
     "ranking": {
       "title": "Top promoters",
@@ -66,10 +55,22 @@
     }
   },
   "promotionCheck": {
-    "description": "Check whether a discount is real from a price tag photo or a product link",
-    "scan": "Scan a QR code",
-    "scanned": "Scanned code",
-    "resultSoon": "The check result will appear here: this part is connected in the next step",
+    "scan": "Open scanner",
+    "newCheck": "New check",
+    "empty": {
+      "title": "No checks yet",
+      "description": "Scan a QR code or take a photo of the price tag: the result, prices and rules appear here"
+    },
+    "conclusion": {
+      "analyzing": "Analyzing…",
+      "analyzingHint": "The AI is reading the prices and comparing them with the price history",
+      "claimTitle": "Detected prices",
+      "analyzingCodeHint": "Comparing with the product's price history"
+    },
+    "verdict": {
+      "checkedAt": "Checked: {{date}}",
+      "confidence": "AI confidence {{value}}"
+    },
     "verdicts": {
       "compliant": "Compliant",
       "violation": "Violation",
@@ -79,12 +80,75 @@
       "productNotFound": "Product not found",
       "ambiguousProduct": "Choose the product"
     },
+    "claim": {
+      "oldPrice": "Old price",
+      "newPrice": "Promotional price",
+      "discountPercent": "Discount"
+    },
+    "sources": {
+      "photo": "Photo (AI)",
+      "code": "Link / QR",
+      "manual": "Manual"
+    },
+    "errors": {
+      "title": "Could not check",
+      "invalidRequest": "The request is invalid. Check the entered data",
+      "imageRejected": "The file is not a readable image or is too small",
+      "imageTooLarge": "The image is too large",
+      "notAPromotion": "No price tag, banner or product page found on the photo",
+      "unsupportedCode": "The link does not point to a product on a tracked marketplace",
+      "extractionFailed": "The AI could not read the photo. Try again later",
+      "upstreamFailed": "The price data service did not answer. Try again later"
+    },
+    "review": {
+      "title": "Confirm the prices",
+      "description": "The AI could not read the prices reliably. Compare them with the price tag"
+    },
+    "candidates": {
+      "title": "Matching products",
+      "description": "The product is not clear. Choose the one on the photo",
+      "score": "Match {{value}}",
+      "select": "Choose"
+    },
+    "analysis": {
+      "promoPrice": "Promotional price",
+      "promotionStart": "Promotion started: {{date}}",
+      "promotionStartAssumed": "Not seen on the site, check date: {{date}}",
+      "promotionStartUnknown": "Promotion start unknown",
+      "shownOldPrice": "Shown old price",
+      "shownOldPriceHint": "The \"before\" price the shop shows",
+      "referencePrice": "Lowest price in 30 days",
+      "referenceWindow": "Between {{range}}",
+      "referenceMissing": "No price history before the promotion",
+      "advertisedDiscount": "Advertised discount",
+      "advertisedDiscountHint": "From the shown prices",
+      "realDiscount": "Real discount",
+      "realDiscountHint": "Against the lowest price in 30 days"
+    },
+    "product": {
+      "title": "Product",
+      "site": "Marketplace",
+      "brand": "Brand",
+      "model": "Model",
+      "category": "Category",
+      "open": "Open on the site"
+    },
     "rules": {
+      "title": "Rules",
+      "critical": "Key",
       "categoryExemption": "Category",
       "lowestPrice30d": "Lowest price in 30 days",
       "historyCoverage": "Price history coverage",
       "discountPercentMatches": "Discount percent",
       "currentPriceMatches": "Current price on the site"
+    },
+    "ruleStatus": {
+      "passed": "Passed",
+      "failed": "Broken",
+      "warning": "Warning",
+      "inconclusive": "Inconclusive",
+      "skipped": "Does not apply",
+      "exempt": "Exempt"
     }
   },
   "marketplaces": {
@@ -113,6 +177,14 @@
       "brands": "Brands",
       "brandsAdded": "new brands",
       "pp": "{{value}} pp"
+    },
+    "chart": {
+      "title": "Promotion dynamics",
+      "onSale": "Products on sale",
+      "discount": "Average discount",
+      "observed": "Tracked products",
+      "empty": "No promotions in this period",
+      "emptyHint": "Try another period"
     }
   },
   "settings": {
@@ -213,16 +285,17 @@
     "aiDetailsFor": "AI explanation of {{name}}"
   },
   "scanner": {
-    "hint": "Point the frame at the QR code or barcode on the price tag",
-    "notFound": "No QR code found in the photo. Pick another one",
+    "hint": "Point the frame at a QR code or take a photo of the price tag",
     "close": "Close",
     "gallery": "Pick from gallery",
     "torchOn": "Turn on flashlight",
     "torchOff": "Turn off flashlight",
     "permissionTitle": "Camera access needed",
-    "permissionDescription": "Hisba uses the camera to scan QR codes",
+    "permissionDescription": "Hisba uses the camera to scan QR codes and photograph price tags",
     "permissionAllow": "Allow",
-    "permissionSettings": "Open settings"
+    "permissionSettings": "Open settings",
+    "capture": "Take photo",
+    "captureFailed": "Could not take the photo. Try again"
   },
   "profile": {
     "title": "Profile",

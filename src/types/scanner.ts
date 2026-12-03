@@ -9,6 +9,8 @@ export interface ScannerOverlayProps {
   onClose: () => void
   onToggleTorch: () => void
   onPickImage: () => void
+  /** Take a photo of the price tag for the AI check */
+  onCapture: () => void
 }
 
 export interface ScannerPermissionProps {

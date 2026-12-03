@@ -1,6 +1,4 @@
-import type { BadgeColor } from './base'
 import type { CheckRule, CheckVerdict } from './check'
-import type { IconComponent } from './common'
 import type { ExplanationAnswerSource, ExplanationErrorCode } from './explanation'
 
 /** What the chat shows about the promotion it was opened for (passed as route params, already formatted) */
@@ -37,15 +35,7 @@ export interface AiChatMessage {
   typed?: boolean
 }
 
-export interface AiChatVerdictStyle {
-  labelKey: string
-  color: BadgeColor
-}
 
-export interface AiChatRuleStyle {
-  icon: IconComponent
-  color: 'success' | 'error' | 'warning' | 'textMuted'
-}
 
 export type AiChatErrorKeys = Record<ExplanationErrorCode, { messageKey: string }>
 

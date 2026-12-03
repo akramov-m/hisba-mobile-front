@@ -2,13 +2,12 @@ import { router } from 'expo-router'
 import { useTranslation } from 'react-i18next'
 import { BaseAlert, BaseScreen } from '~/components/base'
 import { IconCircleX } from '~/components/icons'
-import { DashboardPanels } from '~/features/dashboard/DashboardPanels'
 import { DashboardPromotionRanking } from '~/features/dashboard/DashboardPromotionRanking'
 import { DashboardStats } from '~/features/dashboard/DashboardStats'
 import { useApiError } from '~/hooks/useApiError'
 import { useSiteQuery } from '~/rest/query/site/site.query'
 
-/** Mobile version of hisba-erp /dashboard: KPI tiles, promotion ranking, chart panels */
+/** Mobile version of hisba-erp /dashboard: KPI tiles and the promotion ranking */
 export default function DashboardScreen() {
   const { t } = useTranslation()
   const { apiErrorMessage } = useApiError()
@@ -26,7 +25,6 @@ export default function DashboardScreen() {
         loading={overview.isPending}
         onSelect={siteId => router.push({ pathname: '/marketplaces/[id]', params: { id: siteId } })}
       />
-      <DashboardPanels />
     </BaseScreen>
   )
 }

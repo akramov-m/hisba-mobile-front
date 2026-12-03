@@ -175,3 +175,23 @@ export interface BaseMessageInputProps extends ClassNameProps {
   maxLength?: number
   disabled?: boolean
 }
+
+/** One x position of BaseBarChart: a bar value and a trend-line value (either may be missing) */
+export interface BaseChartPoint {
+  key: string
+  bar: number | null
+  line: number | null
+}
+
+export interface BaseBarChartProps extends ClassNameProps {
+  points: BaseChartPoint[]
+  /** Index of the highlighted bar */
+  selectedIndex: number
+  onSelect: (index: number) => void
+  /** Axis labels: left = bars, right = line, bottom = x of a point */
+  formatBar: (value: number) => string
+  formatLine: (value: number) => string
+  formatX: (point: BaseChartPoint) => string
+  accessibilityLabel: string
+  height?: number
+}

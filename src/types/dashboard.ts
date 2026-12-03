@@ -10,11 +10,6 @@ export interface DashboardStat {
   icon: IconComponent
 }
 
-export interface DashboardPanel {
-  titleKey: string
-  descriptionKey: string
-  icon: IconComponent
-}
 
 export interface DashboardStatsProps {
   overview: SitesOverview | null

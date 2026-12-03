@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Pressable, View } from 'react-native'
 import { BaseBadge, BaseButton, BaseText } from '~/components/base'
 import { IconRefresh } from '~/components/icons'
-import { AI_CHAT_VERDICTS } from '~/constants/ai-chat'
+import { CHECK_VERDICTS } from '~/constants/common/check'
 import { useTypewriter } from '~/hooks/useTypewriter'
 import type { AiChatMessageBubbleProps } from '~/types/ai-chat'
 import { AiChatRules } from './AiChatRules'
@@ -31,7 +31,7 @@ export function AiChatMessageBubble({ message, onRetry, onTyped }: AiChatMessage
     )
   }
 
-  const verdict = message.verdict ? AI_CHAT_VERDICTS[message.verdict] : null
+  const verdict = message.verdict ? CHECK_VERDICTS[message.verdict] : null
 
   return (
     <Pressable

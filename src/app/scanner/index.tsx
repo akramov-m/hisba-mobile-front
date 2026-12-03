@@ -5,14 +5,16 @@ import { StatusBar } from 'expo-status-bar'
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { View } from 'react-native'
-import { PROMOTION_CHECK_PATH } from '~/constants/promotion-check'
+import { PROMOTION_CHECK_DEFAULT_PHOTO_TYPE, PROMOTION_CHECK_PATH, PROMOTION_CHECK_PHOTO_QUALITY } from '~/constants/promotion-check'
 import { SCANNER_BARCODE_TYPES } from '~/constants/scanner'
 import { ScannerOverlay } from '~/features/scanner/ScannerOverlay'
 import { ScannerPermission } from '~/features/scanner/ScannerPermission'
+import type { PromotionCheckRouteParams } from '~/types/promotion-check'
 
 /**
  * Full-screen scanner, opened by the round button in the tab bar (like banking apps).
- * Scans a QR / barcode from the camera or from a gallery photo, then opens the promotion check with it.
+ * A QR / barcode in the frame is checked at once (no AI); the shutter takes a photo of the price tag for the AI check.
+ * A gallery photo is scanned for a code first, and sent as a photo when it has none.
  */
 export default function ScannerScreen() {
   const { t } = useTranslation()
@@ -21,36 +23,52 @@ export default function ScannerScreen() {
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState<string | null>(null)
   const handled = useRef(false)
+  const camera = useRef<CameraView>(null)
 
   function close() {
     if (router.canGoBack()) router.back()
   }
 
-  function finish(code: string) {
+  /** Closes the scanner and opens the check; `at` makes scanning the same thing again a new check */
+  function finish(scan: Omit<PromotionCheckRouteParams, 'at'>) {
     if (handled.current) return
     handled.current = true
     setTorch(false)
     close()
-    router.navigate({ pathname: PROMOTION_CHECK_PATH, params: { code } })
+    router.navigate({ pathname: PROMOTION_CHECK_PATH, params: { ...scan, at: String(Date.now()) } })
   }
 
   function onScanned(result: BarcodeScanningResult) {
-    if (result.data) finish(result.data)
+    if (result.data) finish({ code: result.data })
+  }
+
+  async function capture() {
+    if (busy || !camera.current) return
+    setMessage(null)
+    setBusy(true)
+    try {
+      const picture = await camera.current.takePictureAsync({ quality: PROMOTION_CHECK_PHOTO_QUALITY })
+      finish({ photo: picture.uri, photoType: PROMOTION_CHECK_DEFAULT_PHOTO_TYPE })
+    }
+    catch {
+      setMessage(t('scanner.captureFailed'))
+    }
+    finally {
+      setBusy(false)
+    }
   }
 
   async function pickImage() {
     setMessage(null)
-    const picked = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 })
-    const uri = picked.canceled ? null : picked.assets[0]?.uri
-    if (!uri) return
+    const picked = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: PROMOTION_CHECK_PHOTO_QUALITY })
+    const asset = picked.canceled ? null : picked.assets[0]
+    if (!asset) return
     setBusy(true)
     try {
-      const [found] = await scanFromURLAsync(uri, SCANNER_BARCODE_TYPES)
-      if (found?.data) finish(found.data)
-      else setMessage(t('scanner.notFound'))
-    }
-    catch {
-      setMessage(t('scanner.notFound'))
+      const [found] = await scanFromURLAsync(asset.uri, SCANNER_BARCODE_TYPES).catch(() => [])
+      finish(found?.data
+        ? { code: found.data }
+        : { photo: asset.uri, photoType: asset.mimeType ?? PROMOTION_CHECK_DEFAULT_PHOTO_TYPE })
     }
     finally {
       setBusy(false)
@@ -69,6 +87,7 @@ export default function ScannerScreen() {
     <View className="flex-1 bg-black">
       <StatusBar style="light" />
       <CameraView
+        ref={camera}
         style={{ flex: 1 }}
         facing="back"
         enableTorch={torch}
@@ -82,6 +101,7 @@ export default function ScannerScreen() {
         onClose={close}
         onToggleTorch={() => setTorch(current => !current)}
         onPickImage={pickImage}
+        onCapture={capture}
       />
     </View>
   )

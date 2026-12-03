@@ -108,6 +108,8 @@ export interface ComingSoonProps {
 
 export interface BrandProps {
   iconOnly?: boolean
+  /** md: 32pt (headers), lg: 40pt (the AI chat avatar) */
+  size?: 'md' | 'lg'
 }
 
 export interface LoadErrorProps {

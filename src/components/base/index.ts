@@ -2,6 +2,7 @@
 export { BaseAlert } from './alert/BaseAlert'
 export { BaseAvatar } from './avatar/BaseAvatar'
 export { BaseBadge } from './badge/BaseBadge'
+export { BaseBarChart } from './chart/BaseBarChart'
 export { BaseButton } from './button/BaseButton'
 export { BaseChip } from './chip/BaseChip'
 export { BaseCodeInput } from './input/BaseCodeInput'

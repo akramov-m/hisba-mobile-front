@@ -1,6 +1,4 @@
-import { IconCircleCheck, IconCircleDashed, IconCircleMinus, IconCircleX, IconTriangleAlert } from '~/components/icons'
-import type { AiChatErrorKeys, AiChatRuleStyle, AiChatVerdictStyle } from '~/types/ai-chat'
-import type { CheckRuleStatus, CheckVerdict } from '~/types/check'
+import type { AiChatErrorKeys } from '~/types/ai-chat'
 
 export const AI_CHAT_PATH = '/ai-chat'
 
@@ -30,30 +28,3 @@ export const AI_CHAT_ERROR_KEYS: AiChatErrorKeys = {
   extraction_failed: { messageKey: 'aiChat.errors.upstream' },
 }
 
-export const AI_CHAT_VERDICTS: Record<CheckVerdict, AiChatVerdictStyle> = {
-  compliant: { labelKey: 'promotionCheck.verdicts.compliant', color: 'success' },
-  violation: { labelKey: 'promotionCheck.verdicts.violation', color: 'error' },
-  insufficient_data: { labelKey: 'promotionCheck.verdicts.insufficientData', color: 'warning' },
-  not_regulated: { labelKey: 'promotionCheck.verdicts.notRegulated', color: 'neutral' },
-  no_promotion: { labelKey: 'promotionCheck.verdicts.noPromotion', color: 'neutral' },
-  product_not_found: { labelKey: 'promotionCheck.verdicts.productNotFound', color: 'warning' },
-  ambiguous_product: { labelKey: 'promotionCheck.verdicts.ambiguousProduct', color: 'primary' },
-}
-
-/** `skipped` rules are not shown (they do not apply to this promotion) */
-export const AI_CHAT_RULE_STYLES: Partial<Record<CheckRuleStatus, AiChatRuleStyle>> = {
-  passed: { icon: IconCircleCheck, color: 'success' },
-  failed: { icon: IconCircleX, color: 'error' },
-  warning: { icon: IconTriangleAlert, color: 'warning' },
-  inconclusive: { icon: IconCircleDashed, color: 'warning' },
-  exempt: { icon: IconCircleMinus, color: 'textMuted' },
-}
-
-/** Rule code from hisba-ai → its short name */
-export const AI_CHAT_RULE_NAMES: Record<string, { labelKey: string }> = {
-  category_exemption: { labelKey: 'promotionCheck.rules.categoryExemption' },
-  lowest_price_30d: { labelKey: 'promotionCheck.rules.lowestPrice30d' },
-  history_coverage: { labelKey: 'promotionCheck.rules.historyCoverage' },
-  discount_percent_matches: { labelKey: 'promotionCheck.rules.discountPercentMatches' },
-  current_price_matches: { labelKey: 'promotionCheck.rules.currentPriceMatches' },
-}

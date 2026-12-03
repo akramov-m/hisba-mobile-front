@@ -9,9 +9,9 @@ import { cn } from '~/utils/cn'
 
 /**
  * Drawn over the live camera, so it is always light-on-dark (white / black), whatever the app theme.
- * Top: close · gallery · torch. Middle: the scan frame corners. Under it: hint or message.
+ * Top: close · gallery · torch. Middle: the scan frame corners. Under it: hint or message. Bottom: the shutter.
  */
-export function ScannerOverlay({ torch, message, busy, onClose, onToggleTorch, onPickImage }: ScannerOverlayProps) {
+export function ScannerOverlay({ torch, message, busy, onClose, onToggleTorch, onPickImage, onCapture }: ScannerOverlayProps) {
   const { t } = useTranslation()
   const insets = useSafeAreaInsets()
 
@@ -30,7 +30,7 @@ export function ScannerOverlay({ torch, message, busy, onClose, onToggleTorch, o
         </View>
       </View>
 
-      <View className="flex-1 items-center justify-center gap-8 pb-24" pointerEvents="none">
+      <View className="flex-1 items-center justify-center gap-8" pointerEvents="none">
         <View style={{ width: SCANNER_FRAME_SIZE, height: SCANNER_FRAME_SIZE }}>
           <View className="absolute left-0 top-0 size-12 rounded-tl-3xl border-l-4 border-t-4 border-white" />
           <View className="absolute right-0 top-0 size-12 rounded-tr-3xl border-r-4 border-t-4 border-white" />
@@ -39,6 +39,20 @@ export function ScannerOverlay({ torch, message, busy, onClose, onToggleTorch, o
           {busy ? <View className="flex-1 items-center justify-center"><ActivityIndicator color="white" size="large" /></View> : null}
         </View>
         <BaseText className="px-10 text-center text-h3 font-medium text-white" accessibilityLiveRegion="polite">{message}</BaseText>
+      </View>
+
+      <View className="items-center gap-2" style={{ paddingBottom: insets.bottom + 24 }}>
+        <Pressable
+          onPress={onCapture}
+          disabled={busy}
+          accessibilityRole="button"
+          accessibilityLabel={t('scanner.capture')}
+          accessibilityState={{ disabled: busy }}
+          className={cn('size-[76px] items-center justify-center rounded-full border-4 border-white active:opacity-70', busy && 'opacity-50')}
+        >
+          <View className="size-[60px] rounded-full bg-white" />
+        </Pressable>
+        <BaseText variant="caption" className="font-medium text-white">{t('scanner.capture')}</BaseText>
       </View>
     </View>
   )

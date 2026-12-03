@@ -1,4 +1,4 @@
-import type { Site, SiteDashboard } from './site'
+import type { Site, SiteDashboard, SitePromotionDay } from './site'
 
 export type MarketplacePeriod = '7' | '30' | '90'
 
@@ -14,4 +14,12 @@ export interface MarketplaceStatsProps {
 
 export interface MarketplaceHeaderProps {
   site: Site
+}
+
+export interface MarketplacePromotionChartProps {
+  promotions: SitePromotionDay[]
+  /** true while the first data of a period loads */
+  loading: boolean
+  /** the shown days are from the previous period while the new one loads */
+  dimmed: boolean
 }
